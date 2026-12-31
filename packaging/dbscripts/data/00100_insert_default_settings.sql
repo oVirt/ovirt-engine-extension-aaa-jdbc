@@ -36,8 +36,8 @@ VALUES
 -- Encryption & Passwords
 --
 
-('8669297e-cfd7-45e3-80cd-a464c90694d7', 'PBE_ALGORITHM', 'PBKDF2WithHmacSHA1', 'Algorithm name. see http://docs.oracle.com/javase/7/docs/technotes/guides/security/StandardNames.html'),
-('fa528912-4f3a-4c3a-8e93-561e92d785e8', 'PBE_ITERATIONS', 2000, 'Iterations'),
+('8669297e-cfd7-45e3-80cd-a464c90694d7', 'PBE_ALGORITHM', 'PBKDF2WithHmacSHA256', 'Algorithm name. see http://docs.oracle.com/javase/8/docs/technotes/guides/security/StandardNames.html'),
+('fa528912-4f3a-4c3a-8e93-561e92d785e8', 'PBE_ITERATIONS', 600000, 'Iterations'),
 ('8aa785db-bd8e-4ddd-9590-185b8a870f6f', 'PBE_KEY_SIZE', 256, 'Key Size'),
 
 ('dc3e2fb4-cbcc-4f5c-9b06-5db9ec534aa8','PASSWORD_EXPIRATION_DAYS', 180, 'upon expired password change, new password is valid to X days'),

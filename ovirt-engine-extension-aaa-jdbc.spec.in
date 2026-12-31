@@ -69,6 +69,10 @@ make %{make_common_opts} install
 
 
 %changelog
+* Wed Dec 30 2026 Jean-Louis Dupond <jean-louis@dupond.be> - 1.3.2-1
+- Replace deprecated PBKDF2WithHmacSHA1 with PBKDF2WithHmacSHA256
+- Increase PBE iterations from 2000 to 600000
+
 * Fri Oct 17 2025 Jean-Louis Dupond <jean-louis@dupond.be> - 1.3.1-1
 - Upgrade jackson-core to 2.12.7
 - Upgrade jackson-databind to 2.12.7.1
